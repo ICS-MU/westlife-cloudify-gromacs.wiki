@@ -1,8 +1,6 @@
-Welcome to the westlife-cloudify-gromacs wiki!
+**Important: The primary platform for the project is <u>RHEL/CentOS 7</u>, only this one is tested and guaranteed to work. For the client side (CLI), also the Debian/Ubuntu systems are documented, but you may experience problems with incompatible interpreter or library versions.**
 
 # Deploy
-
-**Important: The primary platform for the project is <u>RHEL/CentOS 7</u>, only this one is tested and guaranteed to work. For the client side (CLI), also the Debian/Ubuntu systems are documented, but you may experience problems with incompatible interpreter or library versions.**
 
 Steps to deploy the Gromacs portal:
 
