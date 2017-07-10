@@ -87,7 +87,7 @@ You can check a state of the Cloudify Manager services by running `cfy status`, 
 
 ```
 cfy status
-Retrieving manager services status... [ip=cloud61b.cerit-sc.cz]
+Retrieving manager services status... [ip=myhost.mydomain.com]
 
 Services:
 +--------------------------------+---------+
