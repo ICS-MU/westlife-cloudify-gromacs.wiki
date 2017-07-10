@@ -4,7 +4,7 @@ Supported versions:
 
 | Component                 | Version                 | OS              |
 |---------------------------|-------------------------|-----------------|
-| **Cloudify CLI**          | 3.4.2 Community Edition | RHEL/CentOS 7.x |
+| **Cloudify `cfy` CLI**    | 3.4.2 Community Edition | RHEL/CentOS 7.x |
 | **Cloudify Manager**      | 3.4.2 Community Edition | RHEL/CentOS 7.x |
 | **Gromacs portal**        |                         | RHEL/CentOS 7.x |
 | **Gromacs worker nodes**  |                         | RHEL/CentOS 7.x |
