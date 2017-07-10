@@ -1,4 +1,4 @@
-For any deployment, you need to have working **cfy** CLI tool. This tool can
+For any deployment, you need to have working `cfy` CLI tool. This tool can
 
 * create and destroy standalone deployment,
 * interact with the Cloudify Manager and trigger create, destroy or scale up/down of the deployment
@@ -23,7 +23,7 @@ python get-cloudify.py -e ~/cfy --version 3.4.2
 
 # Check
 
-The **cfy** tool should be installed into the Python environment inside the `~/cfy`. You have to first activate this environment by sourcing the file `~/cfy/bin/active`. Then you can check the tool is working.
+The `cfy` tool should be installed into the Python environment inside the `~/cfy`. You have to first activate this environment by sourcing the file `~/cfy/bin/active`. Then you can check the tool is working.
 
 ```
 source ~/cfy/bin/activate
