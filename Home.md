@@ -15,3 +15,4 @@ Steps to deploy the Gromacs portal:
 
 1. [Cloudify setup](Cloudify-setup)
 2. [Cloudify Manager setup](Cloudify-Manager-setup) (optional)
+3. [OCCI CLI](OCCI-CLI)
