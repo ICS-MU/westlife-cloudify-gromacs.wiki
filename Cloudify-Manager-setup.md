@@ -1,4 +1,4 @@
-In this chapter, we'll describe how to setup Cloudify Manager on the remote host. You must have a working Cloudify CLI **cfy** from the previous chapter.
+In this chapter, we'll describe how to setup Cloudify Manager on the remote host. You must have a working Cloudify CLI `cfy` from the previous chapter.
 
 # Download
 
@@ -39,7 +39,7 @@ The key's randomart image is:
 +-----------------+
 ```
 
-On the remote host, append content of newly generated `id_rsa-cfy.pub` into `/root//.ssh/authorized_keys`.
+On the remote host, append content of newly generated `id_rsa-cfy.pub` into `/root/.ssh/authorized_keys`.
 
 Now check the SSH connection to the remote host is working:
 
