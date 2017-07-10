@@ -44,7 +44,7 @@ On the remote host, append content of newly generated `id_rsa-cfy.pub` into `/ro
 Now check the SSH connection to the remote host is working:
 
 ```
-ssh -i id_rsa-cfy root@${REMOTE_HOST_NAME}
+ssh -i id_rsa-cfy root@myhost.mydomain.com
 ```
 
 # Blueprints
@@ -61,9 +61,47 @@ We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connecti
 
 # Deploy
 
-we are ready to setup Cloudify Manager on remote host:
+We are ready to setup Cloudify Manager on the remote host:
+
+```bash
+# (re-)initialize the Cloudify environment
+cfy init -r
+
+# bootstrap Cloudify Manager
+cfy bootstrap --install-plugins \
+    -i simple-manager-blueprint-inputs.yaml \
+    -p simple-manager-blueprint.yaml
+```
+
+# Test deployment
+
+Successful bootstrap should finish with following message, e.g.:
 
 ```
-cfy init
-cfy bootstrap -i simple-manager-blueprint-inputs.yaml -p simple-manager-blueprint.yaml --install-plugins
+...
+Bootstrap complete
+Manager is up at myhost.mydomain.com
+```
+
+You can check a state of the Cloudify Manager services by running `cfy status`, e.g.:
+
+```
+cfy status
+Retrieving manager services status... [ip=cloud61b.cerit-sc.cz]
+
+Services:
++--------------------------------+---------+
+|            service             |  status |
++--------------------------------+---------+
+| InfluxDB                       | running |
+| Celery Management              | running |
+| Logstash                       | running |
+| RabbitMQ                       | running |
+| AMQP InfluxDB                  | running |
+| Manager Rest-Service           | running |
+| Cloudify UI                    | running |
+| Webserver                      | running |
+| Riemann                        | running |
+| Elasticsearch                  | running |
++--------------------------------+---------+
 ```
