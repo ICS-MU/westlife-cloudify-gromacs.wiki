@@ -37,7 +37,7 @@ yum -y install occi-cli
 
 # Check
 
-You check now check the OCCI tool is available:
+You can now check the OCCI tool is working:
 
 ```
 occi --version
