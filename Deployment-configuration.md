@@ -47,14 +47,13 @@ The `term` attribute (or URL part after `#` hash) is the required operating syst
 * `olin_resource_tpl` and `worker_resource_tpl` - instance type (sizing). You need to fill both parameters with appropriate instance type name, which matches at least the minimum requirements:
 
 | Instance type         | Minimum            | Recommended
-|-----------------------|--------------------|--------------------------
-| OLIN (portal, batch)  | 4 GiB RAM, 1 core  | 2 GiB RAM, 1 core
-| Worker                | 2 GiB RAM, 1 core  | 8 GiB RAM, 8 cores, GPU
-
+|-----------------------|--------------------|--------------------------------
+| OLIN (portal, batch)  | 4 GiB RAM, 1 core  | 4 GiB RAM, 2 cores
+| Worker                | 2 GiB RAM, 1 core  | 8 GiB RAM, 8 cores, NVIDIA GPU
 
 #### Example
 
-Get list of OS template URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
+Get list of instance type URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
 ```
 $ occi --endpoint=https://carach5.ics.muni.cz:11443 \
@@ -82,3 +81,19 @@ location:     /mixin/resource_tpl/large/
 ```
 
 The `term` attribute (or URL part after `#` hash) is the required instance type name.
+
+* `olin_availability_zone` and `worker_availability_zone` - availability zone on the site, where you want to run the instances.
+
+#### Example
+
+Get list of availability zones URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
+
+```
+$ occi --endpoint=https://carach5.ics.muni.cz:11443 \
+    --auth=x509 --user-cred=/tmp/x509up_u1000 --voms \
+    --action list --resource availability_zone
+http://occi.carach5.ics.muni.cz/occi/infrastructure/availability_zone#uuid_fedcloud_warg_101
+http://occi.carach5.ics.muni.cz/occi/infrastructure/availability_zone#uuid_fedcloud_cerit_sc_103
+```
+
+The URL part after `#` hash is the required availability zone.
