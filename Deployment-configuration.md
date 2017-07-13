@@ -20,9 +20,18 @@ There are 2 types of nodes; each type has its parameter for the option type.
 | OLIN (portal, batch)  | 4 GiB RAM, 1 core  | 4 GiB RAM, 2 cores
 | Worker                | 2 GiB RAM, 1 core  | 8 GiB RAM, 8 cores, NVIDIA GPU
 
-* `olin_availability_zone` and `worker_availability_zone` - availability zone on the site. This can be a different or data center. List of availability zones can be get with the OCCI CLI, see the [example below](#availability-zone)
+* `olin_availability_zone` and `worker_availability_zone` - availability zone on the site. This can be a different or data center. List of availability zones can be get with the OCCI CLI, see the [example below](#availability-zone).
 
-------------------------------------------
+* `olin_scratch_size` and `worker_scratch_size` - disk space in GB to be available for the computation.
+
+## Worker nodes count
+
+* `_WORKERS_` - initial number of deployed worker nodes
+
+If deployment is done with **Cloudify Manager**, the autoscaling functionality is available and following parameters sets the autoscaling limits:
+
+* `_WORKERS_MIN_` - minimum number of running worker nodes
+* `_WORKERS_MAX_` - maximum number of running worker nodes
 
 # OCCI CLI examples
 
