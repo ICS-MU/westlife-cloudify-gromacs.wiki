@@ -5,7 +5,7 @@ All site specific configuration is in `gromacs-inputs.yaml.m4`. It's a combinati
 * `occi_endpoint` configure the remote OCCI server URL. Set to your provider's endpoint.
 * `occi_user_cred` change the absolute path to your VOMS proxy certificate.
 
-Default authentication type is x509 VOMS. The rest `occi_` prefixed parameters can be used to change the authentication parameters. Parameters are handed over to the OCCI CLI.
+Default authentication type is x509 VOMS. The rest `occi_` prefixed parameters can be used to change the other connection parameters (e.g. authentication type, user name, password, CA certificates path). These parameters are handed over to the OCCI CLI, you can also check the OCCI CLI help for more information.
 
 ## Deployment parameters
 
