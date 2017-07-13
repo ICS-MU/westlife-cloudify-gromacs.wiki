@@ -27,9 +27,8 @@ An example of installing from the CentOS 7.x repository:
 
 ```bash
 # add repository definition
-curl \
-    'http://repository.egi.eu/community/software/rocci.cli/4.3.x/releases/repofiles/centos-7-x86_64.repo' \
-    -o /etc/yum.repos.d/rocci-cli.repo
+curl -o /etc/yum.repos.d/rocci-cli.repo \
+    'http://repository.egi.eu/community/software/rocci.cli/4.3.x/releases/repofiles/centos-7-x86_64.repo'
 
 # install via yum
 yum -y install occi-cli
