@@ -11,9 +11,22 @@ Default authentication type is x509 VOMS. The rest `occi_` prefixed parameters c
 
 There are 2 types of nodes; each type has its parameter for the option type.
 
-* `olin_os_tpl` and `worker_os_tpl` - operating system template. You need to fill both with same provider's name of the CentOS 7 image. To get these names, you have to use the OCCI CLI with proper OCCI connection parameters.
+* `olin_os_tpl` and `worker_os_tpl` - operating system template. You need to fill both with the suitable name of the CentOS 7 image template. To get the name, you have to use the OCCI CLI. See [examples below](#operating-system-template).
 
-#### Example
+* `olin_resource_tpl` and `worker_resource_tpl` - instance type (sizing). You need to fill both parameters with a valid instance type name, which matches at least the minimum requirements. To get the names, please use the OCCI CLI as described on the [example below](#instance-type).
+
+| Instance type         | Minimum            | Recommended
+|-----------------------|--------------------|--------------------------------
+| OLIN (portal, batch)  | 4 GiB RAM, 1 core  | 4 GiB RAM, 2 cores
+| Worker                | 2 GiB RAM, 1 core  | 8 GiB RAM, 8 cores, NVIDIA GPU
+
+* `olin_availability_zone` and `worker_availability_zone` - availability zone on the site. This can be a different or data center. List of availability zones can be get with the OCCI CLI, see the [example below](#availability-zone)
+
+------------------------------------------
+
+# OCCI CLI examples
+
+## Operating system template
 
 Get list of OS template URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
@@ -44,14 +57,7 @@ location:     /mixin/os_tpl/uuid_55f38ac1_ff24_5bd5_acea_a9668c7b04da_warg_defau
 
 The `term` attribute (or URL part after `#` hash) is the required operating system template name.
 
-* `olin_resource_tpl` and `worker_resource_tpl` - instance type (sizing). You need to fill both parameters with appropriate instance type name, which matches at least the minimum requirements:
-
-| Instance type         | Minimum            | Recommended
-|-----------------------|--------------------|--------------------------------
-| OLIN (portal, batch)  | 4 GiB RAM, 1 core  | 4 GiB RAM, 2 cores
-| Worker                | 2 GiB RAM, 1 core  | 8 GiB RAM, 8 cores, NVIDIA GPU
-
-#### Example
+## Instance type
 
 Get list of instance type URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
@@ -82,9 +88,7 @@ location:     /mixin/resource_tpl/large/
 
 The `term` attribute (or URL part after `#` hash) is the required instance type name.
 
-* `olin_availability_zone` and `worker_availability_zone` - availability zone on the site, where you want to run the instances.
-
-#### Example
+## Availability zone
 
 Get list of availability zones URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
