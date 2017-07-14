@@ -5,6 +5,12 @@ For any deployment, you need to have working `cfy` CLI tool. This tool can
 
 # Install
 
+## make
+
+```
+make boostrap-cfy
+```
+
 ## RHEL/CentOS/Scientific Linux 7
 
 ```
