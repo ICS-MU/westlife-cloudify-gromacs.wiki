@@ -5,6 +5,12 @@ The deployment blueprint is ready only for the cloud providers which support the
 
 # Install
 
+## make
+
+```
+make bootstrap-occi
+```
+
 ## RHEL/CentOS/Scientific Linux 7
 
 ```
