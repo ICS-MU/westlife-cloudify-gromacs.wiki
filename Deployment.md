@@ -1,3 +1,5 @@
+`Makefile` provides various targets to automate the standalone and Cloudify Manager serviced deployment. You don't need to deal with the `cfy` tool.
+
 ## standalone
 
 * `make cfy-deploy` - deploy portal environment
