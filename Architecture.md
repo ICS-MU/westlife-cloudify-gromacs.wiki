@@ -1,16 +1,25 @@
-Gromacs portal is deployed by the **[Cloudify](http://cloudify.co/)** on cloud providers which support the OCCI API. We are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). There are 2 types of deployment, easy standalone with basic functionality and advanced with auto scaling/healing features.
+Gromacs portal is deployed by the **[Cloudify](http://cloudify.co/)** on cloud providers which support the OCCI API. We are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). There are 2 types of deployment, easy standalone static deployment with basic functionality and advanced with auto scaling/healing features.
 
 ## Standalone
 
-It's the *easiest way* how to deploy the Gromacs portal; you should start with that and move on the other if it doesn't meet your requirements. It allows only one-shot deploy and un-deploy of the Gromacs portal based on the configuration provided initially. It doesn't monitor the environment for crashed nodes or auto-scales (out/in) if the nodes are idling or busy. The deployment is static.
+It's the *easiest way* how to deploy the Gromacs portal; you should start with that and move on the advanced if it doesn't meet your requirements. It allows only one-shot deploy and un-deploy of the Gromacs portal based on the initially provided parameters. It doesn't monitor the environment for crashed nodes or auto scales (out/in) if the nodes are idling or busy. The deployment is static.
 
 You only need to have following tools installed:
 
 * **Cloudify** CLI (`cfy`)
-* **OCCI** CLI (`occi`)
+* **OCCI** CLI (`occi`) on same host
 
 <img src="https://www.lucidchart.com/publicSegments/view/df3b6cd9-dbf7-4a6e-ba11-23340a2f4e09/image.png" width="500px"/>
 
-## Cloudify Manager serviced
+## Advanced (serviced by Cloudify Manager)
+
+The advanced deployment uses the Cloudify Manager to take care of the deployment. It deploys and un-deploys the virtual environment and also monitors the hosts in terms of availability and utilization. If a deployed host crashes, it can be automatically redeployed. Based on the provided limits, the environment can also grow and/or shrink (scale out/in) to avoid the starving jobs and/or idling hosts.
+
+For the advanced deployment, you need:
+
+* **Cloudify** CLI (`cfy`)
+* dedicated host for:
+  * **Cloudify Manager**
+  * **OCCI** CLI (`occi`)
 
 <img src="https://www.lucidchart.com/publicSegments/view/6c0aec08-88c5-403e-b379-7f350129d986/image.png" width="500px" />
