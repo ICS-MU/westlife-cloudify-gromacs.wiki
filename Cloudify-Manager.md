@@ -52,7 +52,7 @@ ssh -i id_rsa-cfy root@myhost.mydomain.com
 
 From previous steps, we have **Cloudify Manager** blueprints ready in the directory `cfy-manager/`. We'll use `simple-manager-blueprint.yaml` and `simple-manager-blueprint-inputs.yaml`, these are able to deploy on existing host.
 
-We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connection parameters for the new host. Please, edit the file and change following parameters appropriately:
+We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connection parameters for the new host. Edit the file and change following parameters appropriately:
 
 * **public_ip**: (put remote host name or IP)
 * **private_ip**: (put remote host name or IP)
