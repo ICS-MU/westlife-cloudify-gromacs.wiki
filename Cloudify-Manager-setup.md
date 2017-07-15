@@ -1,8 +1,8 @@
-In this chapter, we'll describe how to setup Cloudify Manager on the remote host. You must have a working Cloudify CLI `cfy` from the previous chapter.
+Now, we'll describe how to setup the **Cloudify Manager**. You'll need to have a working **Cloudify CLI** (`cfy`) and dedicated remote host.
 
 # Download
 
-Download and extract Cloudify Manager blueprints into `cfy-manager/`:
+Download and extract **Cloudify Manager** blueprints into `cfy-manager/`:
 
 ```
 mkdir cfy-manager
@@ -73,7 +73,7 @@ cfy bootstrap --install-plugins \
     -p simple-manager-blueprint.yaml
 ```
 
-# Test deployment
+# Check
 
 Successful bootstrap should finish with following message, e.g.:
 
