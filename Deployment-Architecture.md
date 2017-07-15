@@ -6,8 +6,8 @@ It's the *easiest way* how to deploy the Gromacs portal; you should start with t
 
 You only need to have following tools installed:
 
-* **Cloudify** CLI (`cfy`)
-* **OCCI** CLI (`occi`) on the same host
+* **Cloudify CLI** (`cfy`)
+* **OCCI CLI** on the same host
 
 <img src="https://www.lucidchart.com/publicSegments/view/df3b6cd9-dbf7-4a6e-ba11-23340a2f4e09/image.png" width="500px"/>
 
@@ -17,9 +17,9 @@ The advanced deployment uses the **Cloudify Manager** to take care of the deploy
 
 For the advanced deployment, you need:
 
-* **Cloudify** CLI (`cfy`)
+* **Cloudify CLI** (`cfy`)
 * dedicated host for:
   * **Cloudify Manager**
-  * **OCCI** CLI (`occi`)
+  * **OCCI CLI**
 
 <img src="https://www.lucidchart.com/publicSegments/view/6c0aec08-88c5-403e-b379-7f350129d986/image.png" width="500px" />
