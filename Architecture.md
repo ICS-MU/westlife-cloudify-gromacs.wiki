@@ -9,8 +9,8 @@ You only need to have following tools installed:
 * **Cloudify** CLI (`cfy`)
 * **OCCI** CLI (`occi`)
 
-![](https://www.lucidchart.com/publicSegments/view/08d6326f-5fd0-440b-af38-f5df0cb4a3df/image.png)
+<img src="https://www.lucidchart.com/publicSegments/view/df3b6cd9-dbf7-4a6e-ba11-23340a2f4e09/image.png" width="500px"/>
 
 ## Cloudify Manager serviced
 
-
+<img src="https://www.lucidchart.com/publicSegments/view/a154137e-353d-47dd-be98-76fee547c2a5/image.png" width="500px" />
