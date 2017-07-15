@@ -1,4 +1,4 @@
-The **OCCI CLI** tool is used to control the cloud and unfortunately, needs to be bootstrapped manually. Based  on chosen deployment type, it must be installed for
+The **OCCI CLI** tool is used to control the cloud and depending on the chosen deployment type, must be installed for
 
 * standalone deployment, on the host alongside the **Cloudify CLI** (`cfy`)
 * advanced deployment, on the **Cloudify Manager** host
