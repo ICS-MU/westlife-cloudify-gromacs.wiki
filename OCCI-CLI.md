@@ -9,7 +9,7 @@ The [Cloudify OCCI plugin](https://github.com/ICS-MU/westlife-cloudify-occi-plug
 
 ## make
 
-Gromacs blueprints come with the Makefile to simplify the deployment process. You can try to bootstrap the **OCCI CLI**  via target `bootstrap-occi`:
+Gromacs blueprint comes with the Makefile to simplify the deployment process. You can try to bootstrap the **OCCI CLI**  via target `bootstrap-occi`:
 
 ```
 make bootstrap-occi
