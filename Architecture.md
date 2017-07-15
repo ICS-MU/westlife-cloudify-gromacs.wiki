@@ -1,4 +1,4 @@
-Gromacs portal is deployed by the **Cloudify** on cloud providers which support the OCCI API. We are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). There are 2 types of deployment, easy standalone with basic functionality and advanced with auto scaling/healing features.
+Gromacs portal is deployed by the **[Cloudify](http://cloudify.co/)** on cloud providers which support the OCCI API. We are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). There are 2 types of deployment, easy standalone with basic functionality and advanced with auto scaling/healing features.
 
 ## Standalone
 
