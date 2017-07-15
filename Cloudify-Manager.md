@@ -1,20 +1,21 @@
-Now, we'll describe how to setup the **Cloudify Manager**. You'll need to have a working **Cloudify CLI** (`cfy`) and dedicated remote host.
+Now, we'll describe how to setup the **Cloudify Manager**. You'll need **Cloudify CLI** (`cfy`) to have a working and a dedicated remote host.
 
 # Download
 
-Download and extract **Cloudify Manager** blueprints into `cfy-manager/`:
+Download and extract **Cloudify Manager** blueprints (deployment scripts) into `cfy-manager/`:
 
 ```
 mkdir cfy-manager
-wget -O manager.tar.gz 'https://github.com/cloudify-cosmo/cloudify-manager-blueprints/archive/3.4.2.tar.gz'
+wget -O manager.tar.gz \
+    'https://github.com/cloudify-cosmo/cloudify-manager-blueprints/archive/3.4.2.tar.gz'
 tar -xvf manager.tar.gz -C cfy-manager/ --strip-components=1
 ```
 
-# Remote host
+# Dedicated host
 
-Now, you need a new remote host running RHEL/CentOS 7.x accessible via SSH from the current host. You'll need access to the private SSH key, which is used for the remote host authentication. Ideally, you'll create a new SSH key pair only for the Cloudify Manager deployment.
+You need another RHEL/CentOS 7.x host accessible via SSH from your host with **Cloudify CLI** (`cfy`). Public key authentication is required for the new host, and you need to have your SSH private key available to the **Cloudify CLI**. Preferably, you create a new SSH key pair only for the **Cloudify Manager** deployment.
 
-On the current host, run the `ssh-keygen` and **don't** use the passphrase:
+On the current host, run `ssh-keygen` and DON'T use any passphrase:
  
 ```
 $ ssh-keygen -f id_rsa-cfy
@@ -39,9 +40,9 @@ The key's randomart image is:
 +-----------------+
 ```
 
-On the remote host, append content of newly generated `id_rsa-cfy.pub` into `/root/.ssh/authorized_keys`.
+On the new host, append content of just generated `id_rsa-cfy.pub` into `/root/.ssh/authorized_keys`.
 
-Now check the SSH connection to the remote host is working:
+Now check the SSH connection to the new host is working:
 
 ```
 ssh -i id_rsa-cfy root@myhost.mydomain.com
@@ -49,9 +50,9 @@ ssh -i id_rsa-cfy root@myhost.mydomain.com
 
 # Blueprints
 
-From previous steps, we have Cloudify Manager blueprints (deployment scripts) ready in the directory `cfy-manager/`. We'll use `simple-manager-blueprint.yaml` and `simple-manager-blueprint-inputs.yaml`, these are able to deploy on existing host.
+From previous steps, we have **Cloudify Manager** blueprints ready in the directory `cfy-manager/`. We'll use `simple-manager-blueprint.yaml` and `simple-manager-blueprint-inputs.yaml`, these are able to deploy on existing host.
 
-We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connection parameters for the remote host. Please, edit the file and change following parameters:
+We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connection parameters for the new host. Please, edit the file and change following parameters appropriately:
 
 * **public_ip**: (put remote host name or IP)
 * **private_ip**: (put remote host name or IP)
@@ -61,7 +62,7 @@ We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connecti
 
 # Deploy
 
-We are ready to setup Cloudify Manager on the remote host:
+We are now ready to setup the **Cloudify Manager** on the new host:
 
 ```bash
 # (re-)initialize the Cloudify environment
@@ -75,7 +76,7 @@ cfy bootstrap --install-plugins \
 
 # Check
 
-Successful bootstrap should finish with following message, e.g.:
+Successful bootstrap should finish with a similar message:
 
 ```
 ...
@@ -83,7 +84,7 @@ Bootstrap complete
 Manager is up at myhost.mydomain.com
 ```
 
-You can check a state of the Cloudify Manager services by running `cfy status`, e.g.:
+You can also check a state of the **Cloudify Manager** services by running `cfy status`, e.g.:
 
 ```
 cfy status
