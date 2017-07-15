@@ -20,10 +20,10 @@ Other files/directories:
 
 # Puppet
 
-The directory `resources/puppet/` contains manifests for the Puppet with the following (standard) structure
+The directory `resources/puppet/` contains manifests for the Puppet with following (standard) structure
 
 * `manifests/` - manifests, triggered by the Cloudify for particular component/deployment stage
 * `site/` - custom modules, modules manage particular service or piece of software 
 * `Puppetfile` - list of external modules and their versions
 
-If you aren't familiar with Puppet and need to modify these scripts, good book to start with is the [Puppet 4.10 Beginner's Guide, 2nd Edition](http://bitfieldconsulting.com/pbg2) by John Arundel.
+If you aren't familiar with Puppet and need to modify these scripts, a great book to start with is the [Puppet 4.10 Beginner's Guide, 2nd Edition](http://bitfieldconsulting.com/pbg2) by John Arundel.
