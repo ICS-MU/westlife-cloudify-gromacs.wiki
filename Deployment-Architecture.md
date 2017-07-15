@@ -1,4 +1,4 @@
-Gromacs portal is deployed by the **[Cloudify](http://cloudify.co/)**, the cloud application orchestrator. The deployment is prepared for the cloud providers which support the OCCI API. In the first place, we are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). There are 2 types of deployment, easy standalone static deployment with basic functionality and advanced with auto scaling/healing features.
+Gromacs portal is deployed by the **[Cloudify](http://cloudify.co/)**, the cloud application orchestrator. The deployment is prepared for the cloud providers which support the OCCI API. In the first place, we are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). There are 2 types of deployment, easy standalone static one with basic functionality and advanced with auto scaling/healing features.
 
 ## Standalone
 
@@ -7,13 +7,13 @@ It's the *easiest way* how to deploy the Gromacs portal; you should start with t
 You only need to have following tools installed:
 
 * **Cloudify** CLI (`cfy`)
-* **OCCI** CLI (`occi`) on same host
+* **OCCI** CLI (`occi`) on the same host
 
 <img src="https://www.lucidchart.com/publicSegments/view/df3b6cd9-dbf7-4a6e-ba11-23340a2f4e09/image.png" width="500px"/>
 
 ## Advanced (serviced by Cloudify Manager)
 
-The advanced deployment uses the Cloudify Manager to take care of the deployment. It deploys and un-deploys the virtual environment and also monitors the hosts in terms of availability and utilization. If a deployed host crashes, it can be automatically redeployed. Based on the provided limits, the environment can also grow and/or shrink (scale out/in) to avoid the starving jobs and/or idling hosts.
+The advanced deployment uses the Cloudify Manager to take care of the deployment. It deploys and un-deploys the virtual environment and also monitors the hosts regarding the availability and utilization. If a deployed host crashes, it can be automatically redeployed. Based on the provided limits, the environment can also grow and shrink (scale out/in) to avoid the starving jobs and idling hosts.
 
 For the advanced deployment, you need:
 
