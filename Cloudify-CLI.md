@@ -4,6 +4,8 @@ For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). Th
 
 ## make
 
+Gromacs blueprints come with the `Makefile` to simplify the deployment process. You can try to bootstrap the **Cloudify CLI** via target `bootstrap-cfy`:
+
 ```
 make boostrap-cfy
 ```
