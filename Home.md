@@ -1,4 +1,4 @@
-**Important: The primary platform for the project is <u>RHEL/CentOS 7</u>, only this one is tested and guaranteed to work. For the client side (`cfy` CLI), also the Debian/Ubuntu systems are documented, but you may experience problems with incompatible interpreter or library versions.**
+**Important: The primary platform for the project is <u>RHEL/CentOS 7</u>, only this one is tested and guaranteed to work. For the client side (`cfy` CLI), also the Debian/Ubuntu systems are documented, but you may experience problems with incompatible interpreters or library versions.**
 
 Supported versions:
 
