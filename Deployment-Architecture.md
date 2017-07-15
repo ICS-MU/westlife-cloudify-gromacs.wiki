@@ -13,7 +13,7 @@ You only need to have following tools installed:
 
 ## Advanced (serviced by Cloudify Manager)
 
-The advanced deployment uses the Cloudify Manager to take care of the deployment. It deploys and un-deploys the virtual environment and also monitors the hosts regarding the availability and utilization. If a deployed host crashes, it can be automatically redeployed. Based on the provided limits, the environment can also grow and shrink (scale out/in) to avoid the starving jobs and idling hosts.
+The advanced deployment uses the **Cloudify Manager** to take care of the deployment. It deploys and un-deploys the virtual environment and continuously monitors the hosts regarding the availability and utilization. If a deployed host crashes, it can be automatically redeployed. Based on the provided limits, the environment can also grow and shrink (scale out/in) to avoid the starving jobs and idling hosts.
 
 For the advanced deployment, you need:
 
