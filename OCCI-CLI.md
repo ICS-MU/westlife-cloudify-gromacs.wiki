@@ -1,11 +1,13 @@
-The deployment blueprint is ready only for the cloud providers which support the OCCI API, we are targeting the EGI's [Federated Cloud](https://www.egi.eu/federation/egi-federated-cloud/). Tool **occi-cli** is used to control the cloud and needs to be installed manually:
+The **OCCI CLI** tool is used to control the cloud and unfortunately, needs to be bootstrapped manually. Based  on chosen deployment type, it needs to be installed for
 
-* for standalone use, on the same host you have **cfy** tool installed or
-* for deployment via Cloudify Manager, on host running the Cloudify Manager
+* standalone deployment, on the host alongside the **Cloudify CLI** (`cfy`)
+* advanced deployment, on the **Cloudify Manager** host
 
 # Install
 
 ## make
+
+Gromacs blueprints come with the Makefile to simplify the deployment process. You can try to bootstrap the **OCCI CLI**  via target bootstrap-occi:
 
 ```
 make bootstrap-occi
