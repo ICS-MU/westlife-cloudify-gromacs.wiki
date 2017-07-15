@@ -12,11 +12,11 @@ You can notice the `.m4` suffix. These files are processed right before the depl
 
 Other files/directories:
 
-* `Makefile` - helps with bootstrapping of the tools and deployment
 * `collectors/` - provides the Torque plugin for the [Diamond](http://diamond.readthedocs.io/en/latest/) metrics collector
 * `resources/` - tree with the [Puppet](https://puppet.com/) manifests and modules
 * `scripts/` - with helper script to interact with the [Puppet](https://puppet.com/)
 * `types/` - contains additional blueprint definitions
+* `Makefile` - helps with bootstrapping of the tools and deployment
 
 # Puppet
 
