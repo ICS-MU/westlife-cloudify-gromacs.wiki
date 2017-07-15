@@ -2,14 +2,14 @@ Provided `Makefile` offers various targets to automate the standalone and advanc
 
 # Standalone
 
-Note: If x509 VOMS authentication is used, you need to have a valid certificate in patch specified by `occi_user_cred` in the [inputs file](Configuration#occi).
+Note: If x509 VOMS authentication is used, you need to have a valid certificate in the path specified by `occi_user_cred` in the [inputs file](Configuration#occi).
 
 * `make cfy-deploy` - deploy portal environment
 * `make cfy-undeploy` - destroy portal environment
 
 # Advanced (Cloudify Manager)
 
-Note: If x509 VOMS authentication is used, you need to have a valid certificate in patch specified by `occi_user_cred` in the [inputs file](Configuration#occi) **on Cloudify Manager host** not only for initial deploy but all time while the deployment is alive!
+Note: If x509 VOMS authentication is used, you need to have a valid certificate in the path specified by `occi_user_cred` in the [inputs file](Configuration#occi) **on Cloudify Manager host** not only for initial deploy but all time while the deployment is alive!
 
 * `make cfm-deploy` - deploy portal environment
 * `make cfm-undeploy` - destroy portal environment
