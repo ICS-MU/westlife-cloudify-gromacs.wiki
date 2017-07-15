@@ -5,30 +5,30 @@ All site specific configuration is in `gromacs-inputs.yaml.m4`. It's a combinati
 * `occi_endpoint` configure the remote OCCI server URL. Set to your provider's endpoint.
 * `occi_user_cred` change the absolute path to your VOMS proxy certificate.
 
-Default authentication type is x509 VOMS. The rest `occi_` prefixed parameters can be used to change the other connection parameters (e.g. authentication type, user name, password, CA certificates path). These parameters are handed over to the OCCI CLI, you can also check the OCCI CLI help for more information.
+Default authentication type is x509 VOMS. The rest `occi_` prefixed parameters can be used to change the other connection parameters (e.g. authentication type, user name, password, CA certificates path). These parameters are handed over to the **OCCI CLI**, you can run `occi --help` for more information.
 
 ## Deployment parameters
 
-There are 2 types of nodes; each type has its parameter for the option type.
+There are 2 types of nodes - main portal node, and workers. Each type has its parameter for the option type.
 
-* `olin_os_tpl` and `worker_os_tpl` - operating system template. You need to fill both with the suitable name of the CentOS 7 image template. To get the name, you have to use the OCCI CLI. See [examples below](#operating-system-template).
+* `olin_os_tpl` and `worker_os_tpl` - operating system template. You need to fill both with the suitable name of the CentOS 7 image template. To get the name, you have to use the **OCCI CLI**. See [examples below](#operating-system-template).
 
-* `olin_resource_tpl` and `worker_resource_tpl` - instance type (sizing). You need to fill both parameters with a valid instance type name, which matches at least the minimum requirements. To get the names, please use the OCCI CLI as described on the [example below](#instance-type).
+* `olin_resource_tpl` and `worker_resource_tpl` - instance type (sizing). You need to fill both parameters with a valid instance type name, which matches at least the minimum requirements. To get the names, please use the **OCCI CLI** as described on the [example below](#instance-type).
 
 | Instance type         | Minimum            | Recommended
 |-----------------------|--------------------|--------------------------------
 | OLIN (portal, batch)  | 4 GiB RAM, 1 core  | 4 GiB RAM, 2 cores
 | Worker                | 2 GiB RAM, 1 core  | 8 GiB RAM, 8 cores, NVIDIA GPU
 
-* `olin_availability_zone` and `worker_availability_zone` - availability zone on the site. This can be a different or data center. List of availability zones can be get with the OCCI CLI, see the [example below](#availability-zone).
+* `olin_availability_zone` and `worker_availability_zone` - site availability zone. This can be a different a different cluster or data center. List of availability zones can be get with the **OCCI CLI**, see the [example below](#availability-zone).
 
-* `olin_scratch_size` and `worker_scratch_size` - disk space in GB to be available for the computation.
+* `olin_scratch_size` and `worker_scratch_size` - scratch space to be available for the computation in GB.
 
 ## Worker nodes count
 
 * `_WORKERS_` - initial number of deployed worker nodes
 
-If deployment is done with **Cloudify Manager**, the autoscaling functionality is available and following parameters sets the autoscaling limits:
+For the advanced deployment with the **Cloudify Manager**, auto scaling functionality is available, and following parameters set the scaling limits:
 
 * `_WORKERS_MIN_` - minimum number of running worker nodes
 * `_WORKERS_MAX_` - maximum number of running worker nodes
@@ -37,7 +37,7 @@ If deployment is done with **Cloudify Manager**, the autoscaling functionality i
 
 ## Operating system template
 
-Get list of OS template URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
+Get list of OS template URLs (for the default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
 ```
 $ occi --endpoint=https://carach5.ics.muni.cz:11443 \
@@ -68,7 +68,7 @@ The `term` attribute (or URL part after `#` hash) is the required operating syst
 
 ## Instance type
 
-Get list of instance type URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
+Get list of instance type URLs (for the default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
 ```
 $ occi --endpoint=https://carach5.ics.muni.cz:11443 \
@@ -99,7 +99,7 @@ The `term` attribute (or URL part after `#` hash) is the required instance type 
 
 ## Availability zone
 
-Get list of availability zones URLs (with default connection parameters provided in `gromacs-inputs.yaml.m4`):
+Get list of availability zones URLs (for the default connection parameters provided in `gromacs-inputs.yaml.m4`):
 
 ```
 $ occi --endpoint=https://carach5.ics.muni.cz:11443 \
