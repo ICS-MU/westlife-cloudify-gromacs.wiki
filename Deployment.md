@@ -1,11 +1,15 @@
-`Makefile` provides various targets to automate the standalone and Cloudify Manager serviced deployment. You don't need to deal with the `cfy` tool.
+Provided `Makefile` offers various targets to automate the standalone and advanced, **Cloudify Manager** serviced, deployment. You don't need to directly deal with the **Cloudify CLI** (`cfy`). If all requirements are met, the deploy is just one simple command.
 
-## standalone
+# Standalone
+
+Note: If x509 VOMS authentication is used, you need to have a valid certificate in patch specified by `occi_user_cred` in the [inputs file](Configuration#occi).
 
 * `make cfy-deploy` - deploy portal environment
 * `make cfy-undeploy` - destroy portal environment
 
-## Cloudify Manager
+# Advanced (Cloudify Manager)
+
+Note: If x509 VOMS authentication is used, you need to have a valid certificate in patch specified by `occi_user_cred` in the [inputs file](Configuration#occi) **on Cloudify Manager host** not only for initial deploy but all time while the deployment is alive!
 
 * `make cfm-deploy` - deploy portal environment
 * `make cfm-undeploy` - destroy portal environment
