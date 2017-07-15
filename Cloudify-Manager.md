@@ -1,4 +1,4 @@
-Now, we'll describe how to setup the **Cloudify Manager**. You'll need **Cloudify CLI** (`cfy`) to have a working and a dedicated remote host.
+Now, we describe how to setup the **Cloudify Manager**. You need to have **Cloudify CLI** (`cfy`) working and a dedicated remote host.
 
 # Download
 
