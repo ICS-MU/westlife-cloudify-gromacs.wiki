@@ -13,4 +13,4 @@ You only need to have following tools installed:
 
 ## Cloudify Manager serviced
 
-<img src="https://www.lucidchart.com/publicSegments/view/a154137e-353d-47dd-be98-76fee547c2a5/image.png" width="500px" />
+<img src="https://www.lucidchart.com/publicSegments/view/6c0aec08-88c5-403e-b379-7f350129d986/image.png" width="500px" />
