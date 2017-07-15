@@ -5,7 +5,8 @@ Supported versions:
 | Component                 | Version                 | OS              |
 |---------------------------|-------------------------|-----------------|
 | **Cloudify CLI (`cfy`)**  | 3.4.2 Community Edition | RHEL/CentOS 7.x |
-| **Cloudify Manager**      | 3.4.2 Community Edition | RHEL/CentOS 7.x |
+| **Cloudify Manager**      | 3.4.2 CommuDeployment architecture
+nity Edition | RHEL/CentOS 7.x |
 | **Gromacs portal**        |                         | RHEL/CentOS 7.x |
 | **Gromacs worker nodes**  |                         | RHEL/CentOS 7.x |
 
@@ -14,8 +15,9 @@ Supported versions:
 Steps to deploy the Gromacs portal:
 
 1. [Deployment architecture](Deployment-architecture)
-2. [Cloudify setup](Cloudify-setup)
-3. [Cloudify Manager setup](Cloudify-Manager-setup) (optional)
-4. [OCCI CLI](OCCI-CLI)
+2. [Required tools](Required-tools):
+    1. [Cloudify CLI](Cloudify-setup)
+    2. [Cloudify Manager](Cloudify-Manager) (optional),
+    3. [OCCI CLI](OCCI-CLI)
 5. [Deployment configuration](Deployment-configuration)
 6. [Deployment](Deployment)
