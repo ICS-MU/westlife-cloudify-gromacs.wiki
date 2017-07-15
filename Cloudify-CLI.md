@@ -1,4 +1,4 @@
-For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). This tool can directly deploy and un-deploy standalone static virtual environment or interact with the **CLoudify Manager**, which takes care of the deployment itself.
+For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). This tool can directly deploy and un-deploy standalone static virtual environment or interact with the **Cloudify Manager**, which takes care of the deployment itself.
 
 # Install
 
@@ -7,10 +7,10 @@ For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). Th
 Gromacs blueprints come with the `Makefile` to simplify the deployment process. You can try to bootstrap the **Cloudify CLI** via target `bootstrap-cfy`:
 
 ```
-make boostrap-cfy
+make bootstrap-cfy
 ```
 
-## RHEL/CentOS/Scientific Linux 7
+## RHEL/CentOS 7.x
 
 ```
 yum install -y python-virtualenv pip
@@ -35,4 +35,4 @@ source ~/cfy/bin/activate
 cfy --version
 ```
 
-The tool is properly installed if you get a non-error output with Cloudify CLI version.
+The tool is properly installed if you get a non-error output.
