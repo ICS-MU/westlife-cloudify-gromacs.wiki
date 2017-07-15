@@ -26,4 +26,4 @@ Other files/directories:
 * `site/` - custom modules, modules manage particular service or piece of software 
 * `Puppetfile` - list of external modules and their versions
 
-If you aren't familiar with Puppet and need to modify these scripts, a great book to start with is the [Puppet 4.10 Beginner's Guide, 2nd Edition](http://bitfieldconsulting.com/pbg2) by John Arundel.
+If you aren't familiar with the Puppet and need to modify these scripts, a great book to start with is the [Puppet 4.10 Beginner's Guide, 2nd Edition](http://bitfieldconsulting.com/pbg2) by John Arundel.
