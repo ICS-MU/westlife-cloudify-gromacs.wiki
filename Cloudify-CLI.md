@@ -1,7 +1,4 @@
-For any deployment, you need to have working `cfy` CLI tool. This tool can
-
-* create and destroy standalone deployment,
-* interact with the Cloudify Manager and trigger create, destroy or scale up/down of the deployment
+For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). This tool can directly deploy and un-deploy standalone static virtual environment or interact with the **CLoudify Manager**, which takes care of the deployment itself.
 
 # Install
 
@@ -36,4 +33,4 @@ source ~/cfy/bin/activate
 cfy --version
 ```
 
-The tool is properly deployed if you get a non-error output with Cloudify CLI version.
+The tool is properly installed if you get a non-error output with Cloudify CLI version.
