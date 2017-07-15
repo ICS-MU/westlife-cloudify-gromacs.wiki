@@ -10,8 +10,9 @@ You can notice the `.m4` suffix. These files are processed right before the depl
 * for standalone, `cfy-gromacs-blueprint.yaml` and `cfy-gromacs-inputs.yaml`
 * for advanced, `cfm-gromacs-blueprint.yaml` and `cfm-gromacs-inputs.yaml`
 
-The repository directories:
+Other files/directories:
 
+* `Makefile` - helps with bootstrapping of the tools and deployment
 * `collectors/` - provides the Torque plugin for the [Diamond](http://diamond.readthedocs.io/en/latest/) metrics collector
 * `resources/` - tree with the [Puppet](https://puppet.com/) manifests, the configuration management system
 * `scripts/` - with helper script to interact with the [Puppet](https://puppet.com/)
