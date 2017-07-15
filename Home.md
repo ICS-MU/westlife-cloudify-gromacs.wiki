@@ -13,11 +13,11 @@ Supported versions:
 
 Steps to deploy the Gromacs portal:
 
-1. [Deployment architecture](Deployment-architecture)  
+1. [Deployment Architecture](Deployment-Architecture)
 2. Requirements:
    1. [Cloudify CLI](Cloudify-CLI)
    2. [Cloudify Manager](Cloudify-Manager) (optional)
    3. [OCCI CLI](OCCI-CLI)
 4. [Repository structure](Repository-structure)
-5. [Deployment configuration](Deployment-configuration)
+5. [Configuration](Configuration)
 6. [Deployment](Deployment)
