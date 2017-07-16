@@ -20,7 +20,7 @@ Other files/directories:
 
 # Puppet
 
-[Puppet](https://puppet.com/), the configuration management system, is used by the **Cloudify** to install, (re)configure and start all the Gromacs components on target hosts. The directory `resources/puppet/` contains manifests and modules for the Puppet:
+[Puppet](https://puppet.com/), the configuration management system, is used by the **Cloudify** to install, (re)configure and start all the managed components on target hosts. The directory `resources/puppet/` contains manifests and modules for the Puppet:
 
 * `manifests/` - manifests, triggered by the **Cloudify** for particular component/deployment stage
 * `site/` - custom modules, modules manage particular service or piece of software 
