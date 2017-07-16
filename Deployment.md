@@ -1,4 +1,4 @@
-Provided `Makefile` offers various targets to automate the standalone and advanced, **Cloudify Manager** serviced, deployment. You don't need to directly deal with the **Cloudify CLI** (`cfy`). If all requirements are met, the deploy is just one simple command.
+Provided `Makefile` offers various targets to automate the standalone and advanced, **Cloudify Manager** serviced, deployment. You don't need to nearly directly deal with the **Cloudify CLI** (`cfy`). If all requirements are met, the deploy is just one simple command.
 
 # Standalone
 
@@ -6,6 +6,10 @@ Note: If x509 VOMS authentication is used, you need to have a valid certificate 
 
 * `make cfy-deploy` - deploy portal environment
 * `make cfy-undeploy` - destroy portal environment
+
+On successful deployment, you get the Gromacs portal endpoint by running:
+
+* `make cfy-outputs`
 
 # Advanced (Cloudify Manager)
 
@@ -15,3 +19,7 @@ Note: If x509 VOMS authentication is used, you need to have a valid certificate 
 * `make cfm-undeploy` - destroy portal environment
 * `make cfm-scale-out` - manually scale out worker nodes (+1)
 * `make cfm-scale-in` - manually scale in worker nodes (-1)
+
+On successful deployment, you get the Gromacs portal endpoint by running:
+
+* `make cfm-outputs`
