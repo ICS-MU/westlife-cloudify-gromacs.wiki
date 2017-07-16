@@ -20,6 +20,6 @@ Note: If x509 VOMS authentication is used, you need to have a valid certificate 
 * `make cfm-scale-out` - manually scale out worker nodes (+1)
 * `make cfm-scale-in` - manually scale in worker nodes (-1)
 
-On successful deployment, you get the Gromacs portal endpoint by running:
+On successful deployment, you get a JSON structure with the Gromacs portal endpoint by running:
 
 * `make cfm-outputs`
