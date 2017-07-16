@@ -7,7 +7,7 @@ Note: If x509 VOMS authentication is used, you need to have a valid certificate 
 * `make cfy-deploy` - deploy portal environment
 * `make cfy-undeploy` - destroy portal environment
 
-On successful deployment, you get the Gromacs portal endpoint by running:
+On successful deployment, you get a JSON structure with the Gromacs portal endpoint by running:
 
 * `make cfy-outputs`
 
