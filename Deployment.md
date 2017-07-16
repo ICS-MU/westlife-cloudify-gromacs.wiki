@@ -1,4 +1,4 @@
-Provided `Makefile` offers various targets to automate the standalone and advanced, **Cloudify Manager** serviced, deployment. You don't need to nearly directly deal with the **Cloudify CLI** (`cfy`). If all requirements are met, the deploy is just one simple command.
+Provided `Makefile` offers various targets to automate the standalone and advanced, **Cloudify Manager** serviced, deployment. You nearly don't need to directly deal with the **Cloudify CLI** (`cfy`). If all requirements are met, the deploy is just one simple command.
 
 # Standalone
 
