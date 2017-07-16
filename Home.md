@@ -18,6 +18,7 @@ Steps to deploy the Gromacs portal:
    1. [Cloudify CLI](Cloudify-CLI)
    2. [Cloudify Manager](Cloudify-Manager) (optional)
    3. [OCCI CLI](OCCI-CLI)
+   4. access to [Gromacs portal source](https://github.com/ICS-MU/westlife-gromacs-portal)
 4. [Repository structure](Repository-structure)
 5. [Configuration](Configuration)
 6. [Deployment](Deployment)
