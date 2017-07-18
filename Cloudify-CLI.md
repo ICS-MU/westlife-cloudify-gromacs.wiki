@@ -2,23 +2,40 @@ For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). Th
 
 # Install
 
+## Prerequisites
+
+Make sure the minimal set of bootstrap dependency packages is installed:
+
+### RHEL/CentOS 7.x
+```
+yum install epel-release
+yum update 
+yum install git make gcc sudo wget python-pip
+```
+
+### Debian/Ubuntu family
+
+TODO
+
 ## make
 
-Gromacs blueprint comes with the `Makefile` to simplify the deployment process. You can try to bootstrap the **Cloudify CLI** via target `bootstrap-cfy`:
+Gromacs blueprint comes with the `Makefile` to simplify the deployment process. The automated way of bootstraping the  **Cloudify CLI** evironment is the make target `bootstrap-cfy`:
 
 ```
 make bootstrap-cfy
 ```
 
-## RHEL/CentOS 7.x
+If it fails for whatever reason, try the manual procedure:
+
+### RHEL/CentOS 7.x
 
 ```
-yum install -y python-virtualenv pip
+yum install -y python-virtualenv
 wget -O get-cloudify.py 'http://repository.cloudifysource.org/org/cloudify3/get-cloudify.py'
 python get-cloudify.py -e ~/cfy --version 3.4.2
 ```
 
-## Debian/Ubuntu family
+### Debian/Ubuntu family
 
 ```
 apt-get install -y python-virtualenv python-pip

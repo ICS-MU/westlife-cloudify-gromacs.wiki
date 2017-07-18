@@ -1,6 +1,13 @@
 Provided `Makefile` offers various targets to automate the standalone and advanced, **Cloudify Manager** serviced, deployment. You nearly don't need to directly deal with the **Cloudify CLI** (`cfy`). If all requirements are met, the deploy is just one simple command.
 
-# Standalone
+## Access to the gromacs portal repository
+
+The deployment includes checkout of the [gromacs portal repository](https://github.com/ICS-MU/westlife-gromacs-portal.git). Make sure you are granted access and that a registered ssh key is used.
+
+Eventually, a clone of the portal repository can be injected as `resources/gromacs-portal`.
+
+
+## Standalone
 
 Note: If x509 VOMS authentication is used, you need to have a valid certificate in the path specified by `occi_user_cred` in the [inputs file](Configuration#occi).
 
@@ -11,7 +18,7 @@ On successful deployment, you get a JSON structure with the Gromacs portal endpo
 
 * `make cfy-outputs`
 
-# Advanced (Cloudify Manager)
+## Advanced (Cloudify Manager)
 
 Note: If x509 VOMS authentication is used, you need to have a valid certificate in the path specified by `occi_user_cred` in the [inputs file](Configuration#occi) **on Cloudify Manager host** not only for initial deploy but all time while the deployment is alive!
 
