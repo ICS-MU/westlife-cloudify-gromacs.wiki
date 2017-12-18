@@ -52,7 +52,7 @@ ssh -i id_rsa-cfy root@myhost.mydomain.com
 
 From previous steps, we have **Cloudify Manager** blueprints ready in the directory `cfy-manager/`. We'll use `simple-manager-blueprint.yaml` and `simple-manager-blueprint-inputs.yaml`, these are able to deploy on existing host.
 
-We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connection parameters for the new host. Edit the file and change following parameters appropriately to have a simple Cloudify Manager host deployed without any security features (authentication, encryption):
+We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connection parameters for the new host. Edit the file and change following parameters appropriately to have a simple **Cloudify Manager** host deployed without any security features (authentication, encryption):
 
 * **public_ip**: (put remote host name or IP)
 * **private_ip**: (put remote host name or IP)
@@ -60,9 +60,9 @@ We need to modify the `simple-manager-blueprint-inputs.yaml` to set the connecti
 * **ssh_key_filename**: (put absolute path to the SSH private key, e.g. `/root/cfy-manager/id_rsa-cfy`)
 * **agents_user**: 'cfy'
 
-### Secured
+## Security
 
-Following blueprint inputs are required to enabled the user authentication and encryption:
+If you are deploying your very first **Cloudify Manager** instance, it's recommended to go just the easy way and skip the security configuration below. But for production use, the security features are highly recommended. Use the following blueprint inputs to enable the encryption and user authentication:
 
 * **security_enabled**: true
 * **ssl_enabled**: true
@@ -75,14 +75,14 @@ Following blueprint inputs are required to enabled the user authentication and e
 * **rabbitmq_cert_private**: (put private key in PEM format, see [below](#2-rabbitmq-certificate))
 * **rabbitmq_cert_public**: (put public key in PEM format, see [below](#2-rabbitmq-certificate))
 
-#### 1. HTTPS certificate
+### 1. HTTPS certificate
 
 SSL certificate for the web/API needs to be placed into directory `resources/ssl/`:
 
 * `server.crt` - certificate
 * `server.key` - private key
 
-#### 2. RabbitMQ certificate
+### 2. RabbitMQ certificate
 
 For the RabbitMQ, you can generate just single purpose self-signed certificate by running:
 
@@ -114,7 +114,7 @@ rabbitmq_cert_public: |
   -----END CERTIFICATE-----
 ```
 
-#### 3. Hack blueprint
+### 3. Hack blueprint
 
 Because the `simple-manager-blueprint.yaml` has errors, it's necessary to edit the file and comment whole sanity checking node. It's necessary to place `#` at the start of each relevant line. The commented section may look like:
 
