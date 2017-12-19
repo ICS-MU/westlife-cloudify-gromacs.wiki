@@ -116,9 +116,13 @@ rabbitmq_cert_public: |
   -----END CERTIFICATE-----
 ```
 
-### 3. Hack blueprint
+### 3. Hack blueprint for self-signed certificates
 
-Because the `simple-manager-blueprint.yaml` has errors, it's necessary to edit the file and comment whole sanity checking node. It's necessary to place `#` at the start of each relevant line. The commented section may look like:
+In case you are using self-signed certificate (deployed in a way the connection can't be verified) for the web/API, you have to hack the blueprint and scripts to avoid the sanity checking and service tests.
+
+#### Remove sanity checking
+
+In `simple-manager-blueprint.yaml`, comment the sanity node  by placing `#` at the start of each relevant line. The commented section may look like:
 
 ```yaml
 #  #################################
@@ -153,6 +157,15 @@ Because the `simple-manager-blueprint.yaml` has errors, it's necessary to edit t
 #        target: manager_resources
 #      - type: cloudify.relationships.depends_on
 #        target: amqp_influx
+```
+
+#### Disable webserver connection test
+
+Edit `components/nginx/scripts/start.py` and disable call of the `utils.verify_server_http`. The commented lines may look like:
+
+```python
+#utils.verify_service_http(NGINX_SERVICE_NAME, nginx_url, check_response,
+#                          headers=headers)
 ```
 
 # Deploy
