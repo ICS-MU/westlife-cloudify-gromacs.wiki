@@ -118,7 +118,7 @@ rabbitmq_cert_public: |
 
 ### 3. Hack blueprint for self-signed certificates
 
-In case you are using self-signed certificate (deployed in a way the connection can't be verified) for the web/API, you have to hack the blueprint and scripts to avoid the sanity checking and service tests.
+In case you are using self-signed certificate for the web/API (RabbitMQ isn't the case), you have to hack the blueprint and script to skip the sanity checking and service tests and avoid fatal SSL verification failure.
 
 #### Remove sanity checking
 
