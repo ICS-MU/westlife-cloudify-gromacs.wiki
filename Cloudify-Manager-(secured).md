@@ -90,8 +90,8 @@ For the RabbitMQ, you can generate just single purpose self-signed certificate b
 
 ```
 openssl req -x509 -nodes -newkey rsa:2048 -days 1000 -batch \
-    -keyout rabbitmq_cert_private.pem \
-    -out rabbitmq_cert_public.pem
+    -keyout rabbitmq_cert_private \
+    -out rabbitmq_cert_public
 ```
 
 Two files are created. You have to paste the content of each file as a value of the inputs parameter of the same name. Multiline format of the value has following syntax:
