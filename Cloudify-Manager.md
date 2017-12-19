@@ -116,9 +116,9 @@ rabbitmq_cert_public: |
   -----END CERTIFICATE-----
 ```
 
-### 3. Hack blueprint for self-signed certificates
+### 3. Hack blueprint for self-signed certificate
 
-In case you are using self-signed certificate for the web/API (RabbitMQ isn't the case), you have to hack the blueprint and script to skip the sanity checking and service tests and avoid fatal SSL verification failure.
+In case you are using self-signed certificate for the web/API (RabbitMQ isn't the case), you have to hack the blueprint and script to skip the sanity checking and service tests to avoid fatal SSL verification failure.
 
 #### Remove sanity checking
 
@@ -177,12 +177,13 @@ We are now ready to setup the **Cloudify Manager** on the new host:
 cfy init -r
 ```
 
-If [security was enabled](#secured), first you need to export the authentication parameters as environment variables:
+If [security was configure](#security), you need to have the authentication parameters exported as the environment variables:
 
 ```
-export CLOUDIFY_SSL_TRUST_ALL=true    # only in case self-signed certificate is used for web/API
 export CLOUDIFY_USERNAME='admin'
 export CLOUDIFY_PASSWORD='put configured password'
+export CLOUDIFY_SSL_TRUST_ALL=true    # only in case self-signed certificate is used for web/API and
+                                      # effective only for post-deploy operations
 ```
 
 And bootstrap the Cloudify Manager:
