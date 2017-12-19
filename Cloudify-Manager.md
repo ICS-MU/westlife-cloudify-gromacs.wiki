@@ -177,7 +177,7 @@ We are now ready to setup the **Cloudify Manager** on the new host:
 cfy init -r
 ```
 
-If [security was configure](#security), you need to have the authentication parameters exported as the environment variables:
+If [security was configured](#security), you need to have the authentication parameters exported as the environment variables:
 
 ```
 export CLOUDIFY_USERNAME='admin'
