@@ -68,7 +68,7 @@ If you are deploying your very first **Cloudify Manager** instance, it's recomme
 * **ssl_enabled**: true
 * **admin_username**: 'admin'
 * **admin_password**: (put secure password)
-* **insecure_endpoints_disabled**: false
+* **insecure_endpoints_disabled**: true
 * **rabbitmq_username**: 'cloudify'
 * **rabbitmq_password**: (put secure password)
 * **rabbitmq_ssl_enabled**: true
@@ -77,10 +77,12 @@ If you are deploying your very first **Cloudify Manager** instance, it's recomme
 
 ### 1. HTTPS certificate
 
-SSL certificate for the web/API needs to be placed into directory `resources/ssl/`:
+SSL certificate for the web/API needs to be placed into directory `resources/ssl/`. 
 
 * `server.crt` - certificate
 * `server.key` - private key
+
+There may be already a testing certificate in the directory, don't use it and replace with your own.
 
 ### 2. RabbitMQ certificate
 
