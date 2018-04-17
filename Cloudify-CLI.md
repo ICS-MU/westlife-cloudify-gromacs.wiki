@@ -15,11 +15,15 @@ yum install git make gcc sudo wget python-pip
 
 ### Debian/Ubuntu family
 
-TODO
+```
+
+apt update 
+apt install git make gcc sudo wget python-pip
+```
 
 ## make
 
-Gromacs blueprint comes with the `Makefile` to simplify the deployment process. The automated way of bootstraping the  **Cloudify CLI** evironment is the make target `bootstrap-cfy`:
+Scipion blueprint comes with the `Makefile` to simplify the deployment process. The automated way of bootstraping the  **Cloudify CLI** evironment is the make target `bootstrap-cfy`:
 
 ```
 make bootstrap-cfy
