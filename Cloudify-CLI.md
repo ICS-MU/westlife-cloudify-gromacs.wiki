@@ -8,9 +8,9 @@ Make sure the minimal set of bootstrap dependency packages is installed:
 
 ### RHEL/CentOS 7.x
 ```
-yum install epel-release
+yum install -y epel-release
 yum update 
-yum install git make gcc sudo wget python-pip
+yum install -y git make gcc sudo wget python-pip
 ```
 
 ### Debian/Ubuntu family
