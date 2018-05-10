@@ -22,7 +22,7 @@ cd cfy-hostpool/examples/local-blueprint/
 vim pool.yaml
 ```
 
-with content of the following syntax:
+with your content following this YAML structure:
 
 ```yaml
 default:
