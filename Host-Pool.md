@@ -15,7 +15,7 @@ tar -xvf hostpool.tar.gz -C cfy-hostpool/ --strip-components=1
 
 # Configure
 
-You need to configure an initial pool of hosts, the service will be deployed with. You still can manage the pool during the runtime, but it's a little more complicated. To manage the initial pool, edit the `pool.yaml`:
+You need to configure an initial pool of hosts, the service will be deployed with. You still can manage the pool during the runtime, but it's a little more complicated. To set the initial pool, edit the `pool.yaml`:
 
 ```
 cd cfy-hostpool/examples/local-blueprint/
