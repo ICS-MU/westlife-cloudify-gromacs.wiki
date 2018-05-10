@@ -15,8 +15,16 @@ tar -xvf hostpool.tar.gz -C cfy-hostpool/ --strip-components=1
 
 # Configure
 
-
-
 ```
 cd cfy-hostpool/examples/local-blueprint/
+vim pool.yaml
 ```
+
+# Deploy
+
+```
+cfy local init -p local-blueprint.yaml
+cfy local execute -w install
+```
+
+Service listens on port 8080 on all IP addresses. If used only locally (standalone Cloudify, or deployed on the same host as Cloudify Manager), it's better to bind the service only on the loopback device. You need to modify the service script `/etc/init.d/cloudify-hostpool`, and replace the occurrence of `0.0.0.0` with `127.0.0.1`. Then restart the service by calling `/etc/init.d/cloudify-hostpool restart`. 
