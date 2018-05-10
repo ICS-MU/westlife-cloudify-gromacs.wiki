@@ -15,9 +15,34 @@ tar -xvf hostpool.tar.gz -C cfy-hostpool/ --strip-components=1
 
 # Configure
 
+You need to configure an initial pool of hosts, the service will be deployed with. You still can manage the pool during the runtime, but it's a little more complicated. To manage the initial pool, edit the `pool.yaml`:
+
 ```
 cd cfy-hostpool/examples/local-blueprint/
 vim pool.yaml
+```
+
+with content of the following syntax:
+
+```yaml
+default:
+  os: linux
+  credentials:
+    username: dummy    # needs to be present, but not respected
+  endpoint:
+    port: 22
+    protocol: ssh
+
+hosts:
+  - name: server0      # unique server name in the host pool
+    endpoint:
+      ip: 1.2.3.4      # host IP address
+    tags: ['olin']     # list tags with suitable host roles ('olin' and/or 'worker')
+
+  - name: server1
+    endpoint:
+      ip: 1.2.3.5
+    tags: ['olin','worker']
 ```
 
 # Deploy
