@@ -52,4 +52,28 @@ cfy local init -p local-blueprint.yaml
 cfy local execute -w install
 ```
 
-Service listens on port 8080 on all IP addresses. If used only locally (standalone Cloudify, or deployed on the same host as Cloudify Manager), it's better to bind the service only on the local address. You need to modify the service script `/etc/init.d/cloudify-hostpool`, and replace the occurrence of `0.0.0.0` with `127.0.0.1`. Then restart the service by calling `/etc/init.d/cloudify-hostpool restart`. 
+Service listens on port 8080 on all IP addresses. If used only locally (standalone Cloudify, or deployed on the same host as Cloudify Manager), it's better to bind the service only on the local address. You need to modify the service script `/etc/init.d/cloudify-hostpool`, and replace the occurrence of `0.0.0.0` with `127.0.0.1`. Then restart the service by calling `/etc/init.d/cloudify-hostpool restart`.
+
+# Runtime pool management
+
+For the service running on localhost, check following examples how to manage the pool on runtime.
+
+## List hosts
+
+```
+curl http://localhost:8080/hosts
+```
+
+## Add host
+
+```
+curl -X POST -H "Content-Type: application/json" \
+    http://localhost:8080/hosts \
+    -d '{"hosts":[{"name": "example_host", "endpoint":{"ip": "1.2.3.4", "port":22, "protocol":"ssh"},"credentials":{"username":"dummy"}, "tags":["olin", "worker"], "os":"linux"}]}'
+```
+
+## Delete host
+
+```
+curl -X DELETE http://localhost:8080/host/12
+```
