@@ -48,8 +48,11 @@ hosts:
 # Deploy
 
 ```
-cfy local init -p local-blueprint.yaml
-cfy local execute -w install
+virtualenv /opt/host-pool-service
+source /opt/host-pool-service/bin/activate
+cfy profiles use local
+cfy init local-blueprint.yaml 
+PYTHONPATH=../../ cfy executions start -b local-blueprint install
 ```
 
 Service listens on port 8080 on all IP addresses. If used only locally (standalone Cloudify, or deployed on the same host as Cloudify Manager), it's better to bind the service only on the local address. You need to modify the service script `/etc/init.d/cloudify-hostpool`, and replace the occurrence of `0.0.0.0` with `127.0.0.1`. Then restart the service by calling `/etc/init.d/cloudify-hostpool restart`.
