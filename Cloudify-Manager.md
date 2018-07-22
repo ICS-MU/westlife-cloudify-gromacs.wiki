@@ -4,7 +4,9 @@
 ---
 ---
 
-Now, we describe how to setup the **Cloudify Manager**. You need to have **Cloudify CLI** (`cfy`) working and a dedicated remote host.
+Now, we describe how to setup the **Cloudify Manager**. There are 2 easy ways how to deploy the **Cloudify Manager** - use preinstalled image (for KVM and Amazon EC2), or use the installer to deploy necessary components on your own existing CentOS 7.x host. We'll focus on the second way, as it gives you more control over the final deployment state.
+
+---
 
 # Download
 
