@@ -10,8 +10,9 @@ Now, we describe how to setup the **Cloudify Manager**. There are 2 easy ways ho
 Notes:
 - http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-manager-install-community-18.2.28.rpm
 - rpm -ivh cloudify-manager-install-community-18.2.28.rpm
-
-
+- cfy_manager install
+- cfy plugins bundle-upload
+- cfy status
 
 ---
 
