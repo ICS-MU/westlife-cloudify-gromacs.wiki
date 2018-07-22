@@ -35,7 +35,7 @@ If it fails for whatever reason, try the manual procedure:
 ```
 yum install -y python-virtualenv
 wget -O get-cloudify.py 'http://repository.cloudifysource.org/org/cloudify3/get-cloudify.py'
-python get-cloudify.py -e ~/cfy --version 3.4.2
+python get-cloudify.py -e ~/cfy --version 18.2.28
 ```
 
 ### Debian/Ubuntu family
@@ -43,7 +43,7 @@ python get-cloudify.py -e ~/cfy --version 3.4.2
 ```
 apt-get install -y python-virtualenv python-pip
 wget -O get-cloudify.py 'http://repository.cloudifysource.org/org/cloudify3/get-cloudify.py'
-python get-cloudify.py -e ~/cfy --version 3.4.2
+python get-cloudify.py -e ~/cfy --version 18.2.28
 ```
 
 # Check
