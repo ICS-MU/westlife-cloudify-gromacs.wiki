@@ -1,6 +1,15 @@
 For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). This tool can directly deploy and un-deploy standalone static virtual environment or interact with the **Cloudify Manager**, which takes care of the deployment itself.
 
-# Install
+# Install as package
+
+The easiest way how to install **Cloudify CLI** (`cfy`) is with the package for you operating system:
+
+* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.rpm
+* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.deb
+* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.pkg
+* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.exe
+
+# Install into Python virtualenv
 
 ## Prerequisites
 
