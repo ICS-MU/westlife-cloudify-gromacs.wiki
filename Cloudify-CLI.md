@@ -4,10 +4,10 @@ For any deployment type, you need to have a working **Cloudify CLI** (`cfy`). Th
 
 The easiest way how to install **Cloudify CLI** (`cfy`) is with the package for you operating system:
 
-* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.rpm
-* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.deb
-* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.pkg
-* http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.exe
+* [rpm](http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.rpm)
+* [deb](http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.deb)
+* [osx](http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.pkg)
+* [exe](http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.exe)
 
 # Install into Python virtualenv
 
@@ -55,7 +55,7 @@ wget -O get-cloudify.py 'http://repository.cloudifysource.org/org/cloudify3/get-
 python get-cloudify.py -e ~/cfy --version 18.2.28
 ```
 
-# Check
+## Check
 
 The `cfy` tool should be installed into the Python environment inside the `~/cfy`. You have to first activate this environment by sourcing the file `~/cfy/bin/active`. Then you can check the tool is working.
 
