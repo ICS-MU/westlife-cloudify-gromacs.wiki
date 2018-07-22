@@ -9,6 +9,12 @@ The easiest way how to install **Cloudify CLI** (`cfy`) is with the package for 
 * [osx](http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.pkg)
 * [exe](http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-cli-community-18.2.28.exe)
 
+Check the tool is installed properly:
+
+```
+cfy --version
+```
+
 # Install into Python virtualenv
 
 ## Prerequisites
