@@ -1,18 +1,66 @@
 # WIP, needs to be updated for Cloudify 4
 
----
----
----
-
-Now, we describe how to setup the **Cloudify Manager**. There are 2 easy ways how to deploy the **Cloudify Manager** - use preinstalled image (for KVM and Amazon EC2), or use the installer to deploy necessary components on your own existing CentOS 7.x host. We'll focus on the second way, as it gives you more control over the final deployment state.
-
-
 Notes:
 - http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-manager-install-community-18.2.28.rpm
 - rpm -ivh cloudify-manager-install-community-18.2.28.rpm
 - cfy_manager install
 - cfy plugins bundle-upload
 - cfy status
+
+---
+
+The section describes how to deploy the **Cloudify Manager**. There are 2 ways - use preinstalled image (for KVM and Amazon EC2), or deploy all necessary components on your own existing CentOS 7.x host (virtual or physical machine, based on your preferences) with the installer.
+
+We'll focus on the second way, as it gives you more control over the final deployment state. It's a 3 steps process.
+
+1. Download and install the installer
+2. Customize the installation
+3. Install the **Cloudify Manager**
+
+# Download installer
+
+Download and install RPM package with the installer
+
+```
+wget http://repository.cloudifysource.org/cloudify/18.2.28/community-release/cloudify-manager-install-community-18.2.28.rpm
+rpm -ivh cloudify-manager-install-community-18.2.28.rpm
+```
+
+If the URL isn't valid anymore, please check the available [downloads](https://cloudify.co/download/) for Cloudify Community.
+
+# Configure
+
+The configuration `/etc/cloudify/config.yaml` might be modified to meet your requirements on the deployment.
+
+TBD private/public_ip
+TBD user
+
+## Security
+
+Customizing the security parameters is necessary for the production deployment. Setting the password for administrator is a minimum for testing deployment.
+
+* **manager.ssl_enabled**: true
+* **manager.security.admin_username**: 'admin'
+* **manager.security.admin_password**: (put secure password)
+* **admin_username**: 'admin'
+* **admin_password**: (put secure password)
+* **rabbitmq.username**: 'cloudify'
+* **rabbitmq.password**: (put secure password)
+* **rabbitmq_cert_private**: (put private key in PEM format, see [below](#2-rabbitmq-certificate))
+* **rabbitmq_cert_public**: (put public key in PEM format, see [below](#2-rabbitmq-certificate))
+
+
+
+
+
+
+### 
+
+
+
+
+
+# Deploy
 
 ---
 
