@@ -29,7 +29,7 @@ Minimal set of required parameters:
 * **manager.public_ip**: (put public IP of the host)
 * **manager.private_ip**: (put public IP of the host)
 
-Note: IPs and initial password for administrator's account can be also specified on the installer command line. If these are your only configuration changes, just proceed with the installation in next section.
+Note: IPs and initial password for administrator's password can be also specified on the installer command line. If these are your only configuration changes, proceed with the installation in next section.
 
 ## Security
 
@@ -55,10 +55,17 @@ If you have own SSL certificate you want to use, provide the paths in relevant p
 
 # Install Cloudify Manager
 
-Install **Cloudify Manager** and a set of basic plugins:
+Install **Cloudify Manager**:
 
 ```
 cfy_manager install
+or
+cfy_manager install --public-ip 1.2.3.4 --private-ip 1.2.3.4
+```
+
+and install common plugins:
+
+```
 cfy plugins bundle-upload
 ```
 
