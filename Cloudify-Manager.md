@@ -29,7 +29,7 @@ Minimal set of required parameters:
 
 ## Security
 
-Customizing the security parameters is necessary for the production deployment. Setting the password for administrator is a minimum for testing deployment.
+Customizing the security parameters is necessary for the production deployment. If no custom password is specified for the Administrator account, it's automatically generated and provided after the installation.
 
 * **manager.ssl_enabled**: true
 * **manager.security.admin_username**: 'admin'
@@ -50,6 +50,8 @@ If you have own SSL certificate you want to use, provide the paths in relevant p
 * **ssl_inputs.ca_key_password**
 
 # Install Cloudify Manager
+
+Install **Cloudify Manager** and a set of basic plugins:
 
 ```
 cfy_manager install
