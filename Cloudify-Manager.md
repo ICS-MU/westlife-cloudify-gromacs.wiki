@@ -16,14 +16,16 @@ wget http://repository.cloudifysource.org/cloudify/18.2.28/community-release/clo
 rpm -ivh cloudify-manager-install-community-18.2.28.rpm
 ```
 
-If the URL isn't valid anymore, please check the available [downloads](https://cloudify.co/download/) for Cloudify Community.
+If the URL isn't valid anymore, please check the current [downloads](https://cloudify.co/download/) for Cloudify Community Manager Images.
 
 # Configure
 
 The configuration `/etc/cloudify/config.yaml` might be modified to meet your requirements on the deployment.
 
-TBD private/public_ip
-TBD user
+Minimal set of required parameters:
+
+* **manager.public_ip**: (put public IP of the host)
+* **manager.private_ip**: (put public IP of the host)
 
 ## Security
 
