@@ -93,3 +93,5 @@ Services:
 | Riemann                        | running |
 +--------------------------------+---------+
 ```
+
+Note: **Cloudify Composer** is commercial component, it's expected not to be installed / running.
