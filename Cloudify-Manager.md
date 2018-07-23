@@ -1,10 +1,11 @@
 The section describes how to deploy the **Cloudify Manager**. There are 2 ways - use preinstalled image (for KVM and Amazon EC2), or deploy all necessary components on your own existing CentOS 7.x host (virtual or physical machine, based on your preferences) with the installer.
 
-We'll focus on the second way, as it gives you more control over the final deployment state. It's a 3 steps process.
+We'll focus on the second way, as it gives you more control over the final deployment state. It's a 4 steps process.
 
 1. Download and install the installer
 2. Customize the installation
 3. Install the **Cloudify Manager**
+4. Validation
 
 # Download installer
 
