@@ -42,25 +42,24 @@ Customizing the security parameters is necessary for the production deployment. 
 * **manager.ssl_enabled**: true
 * **manager.security.admin_username**: 'admin'
 * **manager.security.admin_password**: (put secure password)
-* **admin_username**: 'admin'
-* **admin_password**: (put secure password)
 * **rabbitmq.username**: 'cloudify'
 * **rabbitmq.password**: (put secure password)
-* **rabbitmq_cert_private**: (put private key in PEM format, see [below](#2-rabbitmq-certificate))
-* **rabbitmq_cert_public**: (put public key in PEM format, see [below](#2-rabbitmq-certificate))
 
+### Certificates
 
+If you have own SSL certificate you want to use, provide the paths in relevant parameters below:
 
-
-
-
-### 
-
-
-
-
+* **ssl_inputs.external_cert_path**
+* **ssl_inputs.external_key_path**
+* **ssl_inputs.internal_cert_path**
+* **ssl_inputs.internal_key_path**
+* **ssl_inputs.ca_cert_path**
+* **ssl_inputs.ca_key_path**
+* **ssl_inputs.ca_key_password**
 
 # Deploy
+
+xxx
 
 ---
 
