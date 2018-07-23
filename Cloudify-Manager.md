@@ -55,12 +55,19 @@ cfy plugins bundle-upload
 
 # Validation
 
-Successful bootstrap should finish with a similar message:
+Successful installation should finish with a similar message:
 
 ```
 ...
-Bootstrap complete
-Manager is up at myhost.mydomain.com
+2018-07-23 22:04:18,245 - [MAIN] - NOTICE - Cloudify Manager successfully installed!
+2018-07-23 22:04:18,340 - [MAIN] - NOTICE - Manager is up at http://1.2.3.4
+2018-07-23 22:04:18,341 - [MAIN] - NOTICE - ##################################################
+2018-07-23 22:04:18,341 - [MAIN] - NOTICE - Manager password is **********
+2018-07-23 22:04:18,341 - [MAIN] - NOTICE - ##################################################
+2018-07-23 22:04:18,341 - [MAIN] - NOTICE - To install the default plugins bundle run:
+2018-07-23 22:04:18,341 - [MAIN] - NOTICE - 'cfy plugins bundle-upload'
+2018-07-23 22:04:18,341 - [MAIN] - NOTICE - ##################################################
+2018-07-23 22:04:18,342 - [MAIN] - NOTICE - Finished in 4 minutes and 34 seconds
 ```
 
 You can also check a state of the **Cloudify Manager** services by running `cfy status`, e.g.:
@@ -73,15 +80,16 @@ Services:
 +--------------------------------+---------+
 |            service             |  status |
 +--------------------------------+---------+
-| InfluxDB                       | running |
-| Celery Management              | running |
+| Cloudify Composer              | unknown |
 | Logstash                       | running |
-| RabbitMQ                       | running |
-| AMQP InfluxDB                  | running |
-| Manager Rest-Service           | running |
-| Cloudify UI                    | running |
 | Webserver                      | running |
+| Cloudify Stage                 | running |
+| InfluxDB                       | running |
+| AMQP InfluxDB                  | running |
+| RabbitMQ                       | running |
+| Celery Management              | running |
+| PostgreSQL                     | running |
+| Manager Rest-Service           | running |
 | Riemann                        | running |
-| Elasticsearch                  | running |
 +--------------------------------+---------+
 ```
