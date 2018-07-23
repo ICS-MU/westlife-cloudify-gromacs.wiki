@@ -29,6 +29,8 @@ Minimal set of required parameters:
 * **manager.public_ip**: (put public IP of the host)
 * **manager.private_ip**: (put public IP of the host)
 
+Note: IPs and initial password for administrator's account can be also specified on the installer command line. If these are your only configuration changes, just proceed with the installation in next section.
+
 ## Security
 
 Customizing the security parameters is necessary for the production deployment. If no custom password is specified for the Administrator account, it's automatically generated and provided after the installation.
