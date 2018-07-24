@@ -22,20 +22,18 @@ On successful deployment, you get a JSON structure with the Gromacs portal endpo
 
 First, you need to specify the **Cloudify Manager** server:
 
-### without security
+### non-SSL connection
 
-```bash
-cfy use -t myhost.mydomain.com
+```
+cfy profile use 1.2.3.4 -u admin -p ${password} -t default_tenant
 ```
 
-### secured Cloudify Manager
+### SSL secured connection
 
-```bash
-export CLOUDIFY_USERNAME='admin'
-export CLOUDIFY_PASSWORD='put configured password'
-export CLOUDIFY_SSL_TRUST_ALL=true    # only in case self-signed certificate is used for web/API
+The SSL certificate of the remote server need to be provided as a file path:
 
-cfy use -t myhost.mydomain.com --port 443
+```
+cfy profile use 1.2.3.4 -u admin -p ${password} -t default_tenant --ssl -c ${ssl_cert_path}
 ```
 
 Note: If x509 VOMS authentication is used, you need to have a valid certificate in the path specified by `occi_user_cred` in the [inputs file](Configuration#occi) **on Cloudify Manager host** not only for initial deploy but all time while the deployment is alive!
