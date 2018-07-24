@@ -1,3 +1,7 @@
+!!! This documentation is obsolete, you should install **[Cloudify Manager 4](Cloudify-Manager)** !!!
+
+---
+
 Now, we describe how to setup the **Cloudify Manager**. You need to have **Cloudify CLI** (`cfy`) working and a dedicated remote host.
 
 # Download
