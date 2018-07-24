@@ -33,7 +33,8 @@ cfy profile use 1.2.3.4 -u admin -p ${password} -t default_tenant
 The SSL certificate of the remote server need to be provided as a file path:
 
 ```
-cfy profile use 1.2.3.4 -u admin -p ${password} -t default_tenant --ssl -c ${ssl_cert_path}
+cfy profile use 1.2.3.4 -u admin -p ${password} -t default_tenant \
+    --ssl -c ${ssl_cert_path}
 ```
 
 Note: If x509 VOMS authentication is used, you need to have a valid certificate in the path specified by `occi_user_cred` in the [inputs file](Configuration#occi) **on Cloudify Manager host** not only for initial deploy but all time while the deployment is alive!
