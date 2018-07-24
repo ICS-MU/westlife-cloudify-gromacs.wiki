@@ -14,6 +14,8 @@ Instead of OCCI provisioner, you can use a pool of predeployed hosts provided by
 * `_PROVISIONER_` change to hostpool,
 * `hostpool_service_url` configure with your Host Pool service address
 
+Also, you need to have SSH keys placed in `resources/ssh_hostpool/` to access the hosts provided by Host Pool.
+
 ## Deployment parameters
 
 There are 2 types of nodes - main portal node, and workers. Each type has its parameter for the option type.
